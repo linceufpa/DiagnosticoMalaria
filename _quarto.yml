@@ -1,0 +1,38 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - "*.ipynb"
+    - "AvaliacaoPorPaciente/apresentacao.qmd"
+
+# Os notebooks mostram os resultados já obtidos na época, sem reexecução
+execute:
+  enabled: false
+
+website:
+  title: "Malária"
+  site-url: https://linceufpa.github.io/DiagnosticoMalaria/
+  repo-url: https://github.com/linceufpa/DiagnosticoMalaria
+  navbar:
+    background: "#FFFFFF"   # navbar branca (camada "Site" do TemaRTx.scss)
+    foreground: "#0F1B33"
+    title: "Malária"
+    left:
+      - text: "LINCE"
+        href: https://linceufpa.github.io/
+      - text: "Pesquisadores"
+        href: https://linceufpa.github.io/Pesquisadores/
+    right:
+      - icon: github
+        href: https://github.com/linceufpa/DiagnosticoMalaria
+        aria-label: Repositório no GitHub
+  page-footer:
+    border: false
+    center: "©2026 [LINCE](https://linceufpa.github.io/) · UFPA-CAMTUC-FEE"
+
+format:
+  html:
+    theme: [cosmo, TemaRTx.scss]
+    lang: pt-BR
+    toc: true
